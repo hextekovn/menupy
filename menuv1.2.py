@@ -121,6 +121,10 @@ def realtime_cpu_ram():
         print("\n⏳ Dừng realtime CPU & RAM...")
         input("Nhấn Enter để quay lại menu...")
 
+def menu2():
+    while True:
+        print("HEXTEKO-TOOL")
+
 
 def device_info():
     clear()
